@@ -1,27 +1,29 @@
-# my_num_1 = 1.344
-# my_num_2 = 3577.432
-# num_1 = 1
-# num_2 = 3
-# num_3 = '23'
+# Basic Arithmetics
+
+my_num_1 = 1.344
+my_num_2 = 3577.432
+num_1 = 1
+num_2 = 3
+num_3 = '23'
 
 
-# result = round(my_num_2 / my_num_1,1)
-# result_1 = abs(round(my_num_1 - my_num_2,2))
-# result_2 = my_num_1 ** 5
-# result_3 = pow(5, 8)
-# result_4 = num_1 % num_2
-# result_5 = num_1 + num_2
-# result_6 = num_2 - num_1   
-# result_7 = int(num_3)
+result = round(my_num_2 / my_num_1,1)
+result_1 = abs(round(my_num_1 - my_num_2,2))
+result_2 = my_num_1 ** 5
+result_3 = pow(5, 8)
+result_4 = num_1 % num_2
+result_5 = num_1 + num_2
+result_6 = num_2 - num_1   
+result_7 = int(num_3)
 
 
-# print(result)
-# print(result_1)
-# print(result_2)
-# print(result_3)
-# print(result_4)
-# print(result_5)
-# print(result_6)
+print(result)
+print(result_1)
+print(result_2)
+print(result_3)
+print(result_4)
+print(result_5)
+print(result_6)
 
 #augmentation
 
